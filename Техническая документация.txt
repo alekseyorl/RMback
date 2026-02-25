@@ -1,5 +1,7 @@
 Техническая документация проекта RemBG (ComfyUI/InSPyReNet GUI)
 
+Запуск из папки 1602 команда runenv\Scripts\python.exe third_party\ComfyUI-Inspyrenet-Rembg\gui_frontend.py
+
 1. Введение
 -------------
 Это локальное приложение удаляет фон с изображений, сохраняя готовое RGBA-изображение + маску. В проекте два фронтенда:
